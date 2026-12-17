@@ -1,0 +1,18 @@
+{
+  "name": "cypress-toolshop-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cypress UI and API test framework for Practice Software Testing Toolshop",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:ui": "cypress run --spec \"cypress/e2e/ui/**/*.cy.js\"",
+    "cy:run:api": "cypress run --spec \"cypress/e2e/api/**/*.cy.js\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.4"
+  }
+}
